@@ -1,20 +1,36 @@
-# Qidian-api-collection
-奇点 API 聚合平台使用指南，低成本接入各类AI模型API，帮开发者大幅降低调用成本。
+# Qidian API · Low-Cost AI API Aggregation Platform
 
-## 📌 平台介绍
-奇点 API（apiqd.com）是一个稳定、易用的AI模型API聚合平台，覆盖多类主流大模型接口，注册即享免费额度，可大幅降低开发/测试成本。
+A stable, cost-effective API hub for accessing various generative AI and LLM models.
+Reduce development and testing costs while integrating AI capabilities easily.
 
-## 🚀 注册链接（带邀请福利）
-注册地址：https://apiqd.com/register?ref=INV-6BBQHOMA  
-邀请码：`INV-6BBQHOMA`（使用可享额外福利）
+## Project Introduction
+Qidian API provides unified access to popular AI models through a single platform.
+It lowers barriers for developers, students and creators who want to experiment with AI without high costs.
 
-## ✨ 核心优势
-- 覆盖多类AI模型接口，一站式接入
-- 注册即享2.5$免费额度，新手友好
-- 接口稳定，文档齐全，接入简单
-- 可大幅降低AI模型调用成本
+## Key Benefits
+- **Lower Cost:** Significantly cheaper than direct official API calls.
+- **Stable Access:** Multiple routes and load balancing improve reliability.
+- **Unified Interface:** Consistent API formats across different models.
+- **Transparent Pricing:** Clear billing and usage records.
+- **Free Trial:** New users get free credit to test before paying.
 
-## 📄 说明
-本仓库仅为平台使用指南分享，所有接口服务以官网为准，仅供学习开发使用。
+## Supported Models & APIs
+- Large Language Models (LLMs)
+- Text Generation & Completion
+- Embeddings
+- Image & Video Generation Tools
+- Custom Workflow APIs
 
-如果这份指南对你有帮助，欢迎点个 Star ⭐ 支持一下！
+## Ideal Users
+- Developers building AI applications
+- Students learning generative AI
+- Teams optimizing AI workflow costs
+- Creators using AI for content production
+
+## Quick Access
+Register here: https://apiqd.com/register?ref=INV-6BBQHOMA
+
+## Notes
+This repository is for documentation and sharing only.
+All services are managed by the official platform.
+Use APIs responsibly and comply with legal requirements.
